@@ -4,6 +4,9 @@
 # Benötigte Repository-Secrets (Settings → Secrets and variables → Actions):
 #   BACKUP_DB_URL     Verbindungs-URL "Session pooler" aus Supabase (Port 5432)
 #   BACKUP_PASSWORD   langes Passwort zum Verschlüsseln der Backups (gut aufheben!)
+#   SUPABASE_ANON_KEY "anon"/"publishable" API-Key aus Supabase (Project Settings → API Keys)
+#                     -> damit schickt der Workflow eine echte API-Anfrage, damit das
+#                        kostenlose Projekt nicht wegen Inaktivitaet pausiert wird.
 
 name: Datenbank-Backup
 
@@ -51,6 +54,26 @@ jobs:
               sys.exit(1)
           print("Zugangsdaten sehen gut aus.")
           PY
+
+      - name: 1b - Supabase-Projekt aktiv halten
+        continue-on-error: true      # ein Fehler hier soll das Backup nicht verhindern
+        env:
+          DB_URL: ${{ secrets.BACKUP_DB_URL }}
+          ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          # Projekt-ID aus dem Benutzernamen der DB-URL lesen (postgres.<projekt-id>)
+          REF=$(python3 -c 'import os; from urllib.parse import urlsplit; print((urlsplit(os.environ["DB_URL"].strip()).username or "").split(".",1)[-1])')
+          if [ -z "$ANON_KEY" ]; then
+            echo "::warning::Secret SUPABASE_ANON_KEY fehlt - ohne ihn kann das Projekt nach 7 Tagen pausiert werden."
+            exit 0
+          fi
+          CODE=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 \
+                   -H "apikey: $ANON_KEY" -H "Authorization: Bearer $ANON_KEY" \
+                   "https://$REF.supabase.co/rest/v1/")
+          echo "Supabase-API ($REF) antwortet mit HTTP $CODE"
+          if [ "$CODE" -ge 500 ] || [ "$CODE" = "000" ]; then
+            echo "::warning::Supabase-API nicht erreichbar (HTTP $CODE) - ist das Projekt pausiert?"
+          fi
 
       - name: 2 - Datenbank exportieren
         env:
