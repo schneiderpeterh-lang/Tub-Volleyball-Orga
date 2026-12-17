@@ -69,10 +69,10 @@ jobs:
           fi
           CODE=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 \
                    -H "apikey: $ANON_KEY" -H "Authorization: Bearer $ANON_KEY" \
-                   "https://$REF.supabase.co/rest/v1/")
+                   "https://$REF.supabase.co/auth/v1/settings")
           echo "Supabase-API ($REF) antwortet mit HTTP $CODE"
-          if [ "$CODE" -ge 500 ] || [ "$CODE" = "000" ]; then
-            echo "::warning::Supabase-API nicht erreichbar (HTTP $CODE) - ist das Projekt pausiert?"
+          if [ "$CODE" != "200" ]; then
+            echo "::warning::Supabase-API antwortet nicht mit 200 (HTTP $CODE) - Key falsch (401) oder Projekt pausiert (5xx)?"
           fi
 
       - name: 2 - Datenbank exportieren
