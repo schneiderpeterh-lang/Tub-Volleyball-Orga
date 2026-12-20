@@ -28,7 +28,8 @@ TOOLS = VIDEO / "tools"
 FPS = 30
 W, H = 1920, 1080
 LILA, DUNKEL, AUBERGINE, FLIEDER = "#82368c", "#5e2766", "#1f1030", "#c99ce1"
-DEMO_DB = os.environ.get("DEMO_DB_URL", "postgresql://postgres@localhost:5433/tubdemo")
+APP_DIR = Path(os.environ.get("DEMO_APP_DIR", "/var/tmp/tubphp/app"))   # PHP-App (Version 5.x)
+DEMO_CONFIG = VIDEO / "demo" / "config-demo.php"
 AUDIO_EXT = (".wav", ".m4a", ".mp3", ".aac", ".ogg", ".opus", ".flac", ".mp4", ".caf", ".amr")
 
 
@@ -90,26 +91,21 @@ def port_open(port):
 
 
 def start_demo_app(build):
-    if "supabase" in DEMO_DB or "pooler" in DEMO_DB:
-        sys.exit("DEMO_DB_URL zeigt auf die echte Datenbank – Abbruch.")
-    if port_open(8501):
-        sys.exit("Port 8501 ist belegt. Bitte laufende Streamlit-App beenden.")
-    sh([str(VIDEO / "demo" / "reset.sh")], env={**os.environ, "DEMO_DB_URL": DEMO_DB})
-    run = build / "app-run"
-    (run / ".streamlit").mkdir(parents=True, exist_ok=True)
-    shutil.copy(ROOT / ".streamlit" / "config.toml", run / ".streamlit" / "config.toml")
-    (run / ".streamlit" / "secrets.toml").write_text(
-        f'DB_URL = "{DEMO_DB}"\nVEREINSCODE = "demo-code-2027"\n')
-    log = open(build / "streamlit.log", "w")
-    proc = subprocess.Popen(
-        ["streamlit", "run", str(ROOT / "app.py"), "--server.port", "8501", "--server.headless", "true",
-         "--browser.gatherUsageStats", "false", "--client.toolbarMode", "viewer"],
-        cwd=run, stdout=log, stderr=subprocess.STDOUT)
-    for _ in range(60):
-        if port_open(8501):
+    """PHP-App mit frisch befüllter Demo-Datenbank starten (nie die echte Datenbank)."""
+    if not (APP_DIR / "index.php").exists():
+        sys.exit(f"PHP-App nicht gefunden in {APP_DIR} (DEMO_APP_DIR setzen).")
+    if not port_open(3307):
+        sys.exit("Demo-Datenbank (MariaDB, Port 3307) läuft nicht – siehe video/README.md.")
+    if port_open(8080):
+        sys.exit("Port 8080 ist belegt. Bitte laufende Demo-App beenden.")
+    env = {**os.environ, "TUB_CONFIG": str(DEMO_CONFIG)}
+    sh(["php", str(VIDEO / "demo" / "seed.php"), "--reset"], env=env)
+    log = open(build / "php.log", "w")
+    proc = subprocess.Popen(["php", "-S", "127.0.0.1:8080", "-t", str(APP_DIR)], env=env, stdout=log, stderr=subprocess.STDOUT)
+    for _ in range(40):
+        if port_open(8080):
             break
-        time.sleep(0.5)
-    time.sleep(3)
+        time.sleep(0.25)
     return proc
 
 
@@ -424,7 +420,8 @@ def write_docs():
                 dreh += [f"**Bild:** Titelkarte ({s['karte']})", ""]
             else:
                 wer = {"julia": "Julia Becker (Elternteil, Testkonto)", "trainer": "Jonas Weber (Trainer, Testkonto)",
-                       "admin": "Sabine Krüger (Admin, Testkonto)", None: "nicht eingeloggt"}[s.get("als")]
+                       "admin": "Sabine Krüger (Admin, Testkonto)",
+                       "orga": "Petra Lange (Organisatorin, Testkonto)", None: "nicht eingeloggt"}[s.get("als")]
                 dreh += [f"**Bild:** App ({wer}), Seite „{s.get('start') or 'Start'}“", "",
                          "**Einblendung:** " + " · ".join(s.get("stichpunkte", [])), ""]
             dreh += [f"**Sprechtext:** {s['text']}", ""]

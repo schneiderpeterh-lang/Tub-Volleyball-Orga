@@ -11,16 +11,20 @@ Zwei Videos, gebaut aus einer **Demo-App mit erfundenen Testdaten** – nie mit 
 
 - `scenes/*.json` – Drehbuch: Sprechtext, Einblendungen und Klick-Abfolge je Szene
 - `drehbuch.md`, `sprechtexte.md` – daraus erzeugt (`python3 video/tools/build.py docs`)
-- `demo/` – Testdaten (`seed.py`, `reset.sh`, `sams-demo.csv`)
+- `demo/` – Testdaten für die PHP-App (`seed.php`, `config-demo.php` mit erfundenen Zugangsdaten, `sams-demo.csv`)
 - `tools/record.cjs` – nimmt die Szenen mit Playwright auf
 - `tools/render.cjs` – rendert Titelkarten und Hintergründe
 - `tools/build.py` – Stimme, Aufnahme, Schnitt, Untertitel, Musik → `video/out/`
 
 ## Voraussetzungen
 
-Python-Pakete aus `requirements.txt` plus `qrcode[pil]`, Node mit Playwright, ffmpeg (mit libass),
-espeak-ng mit `mbrola-de6` (Computerstimme), eine lokale PostgreSQL-Datenbank `tubdemo`
-(Standard: `postgresql://postgres@localhost:5433/tubdemo`, änderbar über `DEMO_DB_URL`; die App verlangt SSL).
+Die Videos zeigen die **PHP-App** (Version 5.x, All-Inkl). Ihr Code liegt nicht in diesem Repo:
+- PHP-App entpackt in `/var/tmp/tubphp/app` (oder `DEMO_APP_DIR` setzen), ohne echte `config.php`
+- MariaDB mit leerer Datenbank `tubdemo` auf `127.0.0.1:3307`, Benutzer `tub` / `demo`, Schema aus `sql/schema.mysql.sql`
+- PHP 8.2+ mit `pdo_mysql`, Node mit Playwright, ffmpeg (mit libass), espeak-ng mit `mbrola-de6` (Computerstimme), Python mit `qrcode[pil]`
+
+`build.py` füllt die Demo-Datenbank bei jeder Aufnahme neu (`seed.php --reset`, bricht bei jeder anderen Datenbank ab)
+und startet die App mit `php -S 127.0.0.1:8080`.
 
 ## Bauen
 

@@ -1,164 +1,148 @@
 {
   "id": "v2",
   "titel": "TuB Helfer-Orga – Für Trainer & Orga",
-  "untertitel": "Aufgaben anlegen, Punkte auswerten, Spielplan verwalten",
+  "untertitel": "Spiele und Aufgaben verwalten, Helferpunkte, Spielplan",
   "geraet": "pc",
   "szenen": [
     {
-      "id": "v2-01",
-      "kapitel": "",
-      "titel": "Willkommen",
-      "karte": "intro",
+      "id": "v2-01", "kapitel": "", "titel": "Willkommen", "karte": "intro",
       "text": "Dieses Video ist für Trainerinnen und Trainer, für die Orga und für den Admin. Du siehst, wie du Aufgaben anlegst, Helferpunkte auswertest und den Spielplan verwaltest."
     },
     {
-      "id": "v2-02",
-      "kapitel": "1",
-      "titel": "Was du zusätzlich kannst",
-      "stichpunkte": ["Alles, was Eltern sehen", "Aufgaben anlegen und löschen", "Punkte & Auswertung", "Rollen vergibt nur der Admin"],
-      "als": "trainer",
-      "start": "",
-      "text": "Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen, plus ein paar Extras: Du legst Aufgaben an und siehst die Punkte & Auswertung. Trainer sehen ihr Team, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.",
-      "aktionen": [
-        {"do": "wait", "ms": 1500},
-        {"do": "hover", "text": "Punkte & Auswertung"},
-        {"do": "wait", "ms": 2500},
-        {"do": "show", "text": "Hilfe gesucht", "align": 0.2},
-        {"do": "wait", "ms": 2500}
-      ]
-    },
-    {
-      "id": "v2-03",
-      "kapitel": "2",
-      "titel": "Aufgaben für einen Spieltag",
-      "stichpunkte": ["Spiel öffnen", "„Neuen Orga-Punkt erstellen“", "Kategorie, Details, Personen, Punkte", "Zusagen des Teams im Blick"],
-      "als": "trainer",
-      "start": "spieltage",
-      "text": "Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne unter Spieltage das Spiel. Oben siehst du, wer zugesagt hat. Weiter unten, bei Neuen Orga-Punkt erstellen, wählst du die Kategorie oder schreibst eine eigene, dazu Details, wie viele Personen du brauchst und wie viele Punkte es gibt. Hinzufügen, und schon sehen alle Eltern des Teams die Aufgabe. Mit Löschen entfernst du sie wieder.",
-      "aktionen": [
-        {"do": "wait", "ms": 800},
-        {"do": "expander", "text": "TuB Bocholt U14 vs. SV Rhede"},
-        {"do": "show", "text": "Spieler-Teilnahme", "align": 0.15},
-        {"do": "wait", "ms": 1800},
-        {"do": "show", "text": "Neuen Orga-Punkt erstellen", "align": 0.1},
-        {"do": "select", "label": "Kategorie / Was wird gebraucht?", "option": "Sonstiges (Freitext)", "nth": 0},
-        {"do": "fill", "label": "Eigene Eingabe (falls Sonstiges gewählt):", "value": "Kasse am Eingang", "nth": 0},
-        {"do": "fill", "label": "Details", "value": "Eintritt kassieren, 9:30 bis 12 Uhr", "nth": 0},
-        {"do": "number", "label": "Anzahl Personen", "value": "2", "nth": 0},
-        {"do": "number", "label": "Punkte für diese Aufgabe", "value": "2", "nth": 0},
-        {"do": "button", "name": "Hinzufügen", "nth": 0},
-        {"do": "wait", "ms": 1500},
-        {"do": "show", "text": "Kasse am Eingang", "align": 0.3},
-        {"do": "wait", "ms": 2500}
-      ]
-    },
-    {
-      "id": "v2-04",
-      "kapitel": "3",
-      "titel": "Aufgaben ohne Spieltag",
-      "stichpunkte": ["Unter „Freie Aufgaben“", "z. B. Trikots waschen, Geräteraum", "Teams und Datum wählen"],
-      "als": "trainer",
-      "start": "aufgaben",
-      "text": "Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du unter Freie Aufgaben an. Gleiches Prinzip: Kategorie, Details, Helfer, Punkte, Teams und Datum.",
-      "aktionen": [
-        {"do": "wait", "ms": 800},
-        {"do": "expander", "text": "Allgemeine Aufgabe anlegen"},
-        {"do": "select", "label": "Kategorie", "option": "Sonstiges (Freitext)"},
-        {"do": "fill", "label": "Eigene Eingabe (falls Sonstiges gewählt):", "value": "Bälle aufpumpen"},
-        {"do": "fill", "label": "Details", "value": "Alle Bälle der U14 prüfen und aufpumpen"},
-        {"do": "multiselect", "label": "Teams", "option": "U14"},
-        {"do": "button", "name": "Speichern"},
-        {"do": "wait", "ms": 1500},
-        {"do": "show", "text": "Bälle aufpumpen", "align": 0.3},
-        {"do": "wait", "ms": 2000}
-      ]
-    },
-    {
-      "id": "v2-05",
-      "kapitel": "4",
-      "titel": "Punkte & Auswertung",
-      "stichpunkte": ["Helferpunkte aller Eltern", "Trainer: gefiltert aufs eigene Team", "Wer hilft viel, wen ansprechen?"],
-      "als": "trainer",
-      "start": "punkte",
-      "text": "Unter Punkte & Auswertung siehst du, wie viele Helferpunkte die Eltern gesammelt haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.",
+      "id": "v2-02", "kapitel": "1", "titel": "Die Verwaltung", "karte": null,
+      "stichpunkte": ["Alles, was Eltern sehen", "Mehr → Verwaltung", "Trainer: eigene Teams", "Rollen vergibt der Admin"],
+      "als": "trainer", "start": "uebersicht",
+      "text": "Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen. Dazu kommt unter Mehr die Verwaltung: Dort legst du Spiele und Aufgaben an und siehst die Helferpunkte. Trainer verwalten ihre eigenen Teams, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.",
       "aktionen": [
         {"do": "wait", "ms": 2500},
-        {"do": "hover", "selector": "[data-testid=\"stDataFrame\"]"},
-        {"do": "wait", "ms": 4000}
-      ]
-    },
-    {
-      "id": "v2-06",
-      "kapitel": "",
-      "titel": "Für den Admin",
-      "karte": "kapitel",
-      "text": "Ab hier geht es um die Aufgaben des Admins. Als Trainer kannst du an dieser Stelle aufhören."
-    },
-    {
-      "id": "v2-07",
-      "kapitel": "5",
-      "titel": "Spielplan aus SAMS importieren",
-      "stichpunkte": ["Spielplan in SAMS als CSV exportieren", "Hochladen, Vorschau prüfen", "Team wählen, importieren", "Schiedsgericht-Aufgaben automatisch"],
-      "als": "admin",
-      "start": "admin",
-      "text": "Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn unter Admin hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Kommt ein neuer Spielplan, setzt du das Team vorher oben unter Spielplan zurücksetzen zurück.",
-      "aktionen": [
-        {"do": "wait", "ms": 800},
-        {"do": "show", "text": "Spielplan-Import (SAMS CSV)", "align": 0.1},
-        {"do": "upload", "file": "video/demo/sams-demo.csv"},
-        {"do": "wait", "ms": 2500},
-        {"do": "multiselect", "label": "Für welches Team gilt dieser Spielplan?", "option": "U16"},
-        {"do": "button", "name": "Diese 4 Spiele importieren"},
+        {"do": "nav", "label": "Mehr"},
         {"do": "wait", "ms": 1500},
-        {"do": "show", "text": "Schiedsgericht-Aufgaben für U16 importiert", "align": 0.4},
+        {"do": "link", "name": "Verwaltung"},
         {"do": "wait", "ms": 2000},
-        {"do": "show", "text": "Spielplan zurücksetzen (Massen-Löschen)", "align": 0.1},
-        {"do": "wait", "ms": 2500}
+        {"do": "hover", "selector": ".tile[href*=\"v_spiele\"]"},
+        {"do": "wait", "ms": 1200},
+        {"do": "hover", "selector": ".tile[href*=\"v_aufgabe\"]"},
+        {"do": "wait", "ms": 1200},
+        {"do": "hover", "selector": ".tile[href*=\"v_punkte\"]"},
+        {"do": "wait", "ms": 1500}
       ]
     },
     {
-      "id": "v2-08",
-      "kapitel": "6",
-      "titel": "Rollen vergeben",
-      "stichpunkte": ["Trainer, Organisator, Admin", "Nur der Admin vergibt Rollen", "Gilt ab dem nächsten Login"],
-      "als": "admin",
-      "start": "admin",
-      "text": "Unter Rollen vergeben machst du aus einem normalen Konto einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt ab dem nächsten Login.",
+      "id": "v2-03", "kapitel": "2", "titel": "Aufgaben für einen Spieltag", "karte": null,
+      "stichpunkte": ["Verwaltung → Spiele → Spiel", "„+ Aufgabe“", "Was, Details, Helfer, Punkte", "Für alle Eltern des Teams sichtbar"],
+      "als": "trainer", "start": "verwaltung",
+      "text": "Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne in der Verwaltung unter Spiele das Spiel und klick bei Aufgaben auf das Plus. Wähle, was gebraucht wird, oder schreib eine eigene Bezeichnung, dazu Details, wie viele Helfer du brauchst und wie viele Punkte es gibt. Aufgabe anlegen, und schon sehen alle Eltern des Teams die Aufgabe. Mit Löschen entfernst du sie wieder.",
       "aktionen": [
-        {"do": "show", "text": "Rollen vergeben", "align": 0.1},
-        {"do": "select", "label": "Benutzer", "option": "Markus Wolf (Elternteil)"},
-        {"do": "select", "label": "Neue Rolle", "option": "Trainer"},
-        {"do": "button", "name": "Rolle speichern"},
-        {"do": "wait", "ms": 1200},
-        {"do": "show", "text": "Rolle geändert", "align": 0.4},
+        {"do": "wait", "ms": 800},
+        {"do": "tap", "selector": ".tile[href*=\"v_spiele\"]"},
+        {"do": "wait", "ms": 1000},
+        {"do": "link", "name": "TuB Bocholt U14 vs. SV Rhede"},
+        {"do": "show", "text": "Schiedsgericht", "align": 0.6},
+        {"do": "show", "text": "Spiel löschen", "align": 0.75},
+        {"do": "tap", "selector": "a[href*=\"v_aufgabe\"][href*=\"event\"]"},
+        {"do": "select", "label": "Was wird gebraucht?", "option": "Kasse / Theke"},
+        {"do": "fill", "label": "Details", "value": "Eintritt kassieren, 9:30 bis 12 Uhr"},
+        {"do": "set", "label": "Anzahl Helfer", "value": "2"},
+        {"do": "set", "label": "Punkte", "value": "2"},
+        {"do": "button", "name": "Aufgabe anlegen"},
+        {"do": "show", "text": "Kasse / Theke", "align": 0.5},
+        {"do": "hover", "selector": ".admin-row:has-text(\"Kasse / Theke\") button.btn-danger"},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v2-04", "kapitel": "3", "titel": "Aufgaben ohne Spieltag", "karte": null,
+      "stichpunkte": ["Verwaltung → Aufgaben", "z. B. Trikots waschen, Geräteraum", "Datum und Teams wählen"],
+      "als": "trainer", "start": "verwaltung",
+      "text": "Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du in der Verwaltung unter Aufgaben an. Gleiches Prinzip: Bezeichnung, Details, Helfer, Punkte, dazu Datum und Teams.",
+      "aktionen": [
+        {"do": "wait", "ms": 600},
+        {"do": "tap", "selector": ".tile[href*=\"v_aufgabe\"]"},
+        {"do": "fill", "label": "Eigene Bezeichnung", "value": "Bälle aufpumpen"},
+        {"do": "fill", "label": "Details", "value": "Alle Bälle der U14 prüfen"},
+        {"do": "set", "label": "Anzahl Helfer", "value": "1"},
+        {"do": "set", "label": "Datum", "value": "heute+18"},
+        {"do": "set", "label": "Uhrzeit", "value": "18:00"},
+        {"do": "choose", "text": "U14"},
+        {"do": "button", "name": "Aufgabe anlegen"},
+        {"do": "show", "text": "Aufgaben ohne Spiel", "align": 0.3},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v2-05", "kapitel": "4", "titel": "Helferpunkte", "karte": null,
+      "stichpunkte": ["Punkte aller Eltern", "inkl. Aufgaben für die Kinder", "Trainer: aufs eigene Team gefiltert", "Wer hilft viel, wen ansprechen?"],
+      "als": "trainer", "start": "verwaltung",
+      "text": "Unter Helferpunkte siehst du, wie viele Punkte die Eltern gesammelt haben, auch für Aufgaben, die sie für ihre Kinder übernommen haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.",
+      "aktionen": [
+        {"do": "wait", "ms": 600},
+        {"do": "tap", "selector": ".tile[href*=\"v_punkte\"]"},
+        {"do": "wait", "ms": 2000},
+        {"do": "hover", "selector": "table tbody tr:first-child"},
+        {"do": "wait", "ms": 2000},
+        {"do": "hover", "selector": "table tbody tr:last-child"},
         {"do": "wait", "ms": 2000}
       ]
     },
     {
-      "id": "v2-09",
-      "kapitel": "7",
-      "titel": "Passwort zurücksetzen & Konten löschen",
-      "stichpunkte": ["Neues Passwort, mind. 8 Zeichen", "Persönlich weitergeben", "Konten löschen, wenn jemand geht"],
-      "als": "admin",
-      "start": "admin",
-      "text": "Hat jemand sein Passwort vergessen, vergibst du unter Passwort zurücksetzen ein neues, mit mindestens acht Zeichen, und gibst es der Person weiter. Ganz unten kannst du Konten löschen, zum Beispiel wenn jemand den Verein verlässt.",
+      "id": "v2-06", "kapitel": "", "titel": "Für Orga & Admin", "karte": "kapitel",
+      "text": "Ab hier geht es um die Aufgaben von Orga und Admin. Als Trainer kannst du an dieser Stelle aufhören."
+    },
+    {
+      "id": "v2-07", "kapitel": "5", "titel": "Spielplan aus SAMS importieren", "karte": null,
+      "stichpunkte": ["Orga und Admin", "SAMS-Spielplan als CSV", "Vorschau prüfen, Team wählen", "Schiedsgericht-Aufgaben automatisch"],
+      "als": "orga", "start": "verwaltung",
+      "text": "Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn in der Verwaltung unter SAMS-Import hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Spiele, die schon da sind, werden übersprungen.",
       "aktionen": [
-        {"do": "show", "text": "Passwort zurücksetzen", "align": 0.1},
-        {"do": "select", "label": "Benutzer auswählen:", "option": "Julia Becker (julia@demo.tub)"},
-        {"do": "fill", "label": "Neues Passwort", "value": "Neustart-2027"},
-        {"do": "button", "name": "Passwort überschreiben"},
-        {"do": "wait", "ms": 1200},
-        {"do": "show", "text": "Passwort erfolgreich geändert", "align": 0.3},
+        {"do": "wait", "ms": 600},
+        {"do": "tap", "selector": ".tile[href*=\"v_import\"]"},
         {"do": "wait", "ms": 1500},
-        {"do": "show", "text": "User Löschen", "align": 0.6},
+        {"do": "upload", "file": "video/demo/sams-demo.csv"},
+        {"do": "button", "name": "Vorschau anzeigen"},
+        {"do": "wait", "ms": 3500},
+        {"do": "show", "text": "Für welches Team", "align": 0.4},
+        {"do": "choose", "text": "U16"},
+        {"do": "wait", "ms": 600},
+        {"do": "button", "name": "Spiele importieren"},
         {"do": "wait", "ms": 2500}
       ]
     },
     {
-      "id": "v2-10",
-      "kapitel": "",
-      "titel": "Danke!",
-      "karte": "outro",
+      "id": "v2-08", "kapitel": "6", "titel": "Rollen vergeben", "karte": null,
+      "stichpunkte": ["Nur der Admin", "Verwaltung → Personen", "Trainer, Organisator, Admin", "Gilt sofort"],
+      "als": "admin", "start": "verwaltung",
+      "text": "Rollen vergibt nur der Admin. Unter Personen öffnest du das Konto und machst daraus einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt sofort.",
+      "aktionen": [
+        {"do": "wait", "ms": 600},
+        {"do": "tap", "selector": ".tile[href*=\"v_personen\"]"},
+        {"do": "wait", "ms": 800},
+        {"do": "link", "name": "Markus Wolf"},
+        {"do": "choose", "text": "Trainer"},
+        {"do": "button", "name": "Rolle speichern"},
+        {"do": "wait", "ms": 2000}
+      ]
+    },
+    {
+      "id": "v2-09", "kapitel": "7", "titel": "Passwort zurücksetzen & Personen löschen", "karte": null,
+      "stichpunkte": ["Leer lassen = zufälliges Passwort", "Wird nur einmal angezeigt", "Persönlich weitergeben", "Personen löschen, wenn jemand geht"],
+      "als": "admin", "start": "v_personen",
+      "text": "Hat jemand sein Passwort vergessen, setzt du auf derselben Seite ein neues. Lässt du das Feld leer, erzeugt die App ein zufälliges Passwort. Es wird nur einmal angezeigt, also gleich notieren und persönlich weitergeben. Ganz unten kannst du Personen löschen, zum Beispiel wenn jemand den Verein verlässt.",
+      "aktionen": [
+        {"do": "wait", "ms": 600},
+        {"do": "link", "name": "Julia Becker"},
+        {"do": "show", "text": "Passwort zurücksetzen", "align": 0.4},
+        {"do": "wait", "ms": 800},
+        {"do": "button", "name": "Passwort setzen"},
+        {"do": "wait", "ms": 1200},
+        {"do": "show", "text": "Neues Passwort", "align": 0.25},
+        {"do": "wait", "ms": 3000},
+        {"do": "show", "text": "Person löschen", "align": 0.7},
+        {"do": "hover", "text": "Person löschen"},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v2-10", "kapitel": "", "titel": "Danke!", "karte": "outro",
       "text": "Das war's. Danke, dass ihr den Verein am Laufen haltet! Fragen zur App beantwortet der Admin."
     }
   ]
