@@ -28,15 +28,15 @@ So geht's:
 
 ### Datei `v1-05` – Helferaufgaben übernehmen
 
-> Bei jedem Heimspiel brauchen wir Helfer: für die Cafeteria, den Aufbau oder das Schiedsgericht. Unter Hilfe gesucht siehst du, was noch offen ist. Trag ein, was du mitbringst, und tipp auf Eintragen. Für jede Aufgabe gibt es Helferpunkte, als sichtbares Dankeschön. Deine Aufgaben stehen weiter unten. Dort kannst du sie auch wieder abgeben.
+> Bei jedem Heimspiel brauchen wir Helfer: für die Cafeteria, den Aufbau oder das Schiedsgericht. Unter Hilfe gesucht siehst du, was noch offen ist. Tipp auf das Plus, trag ein, was du mitbringst, und tipp auf Übernehmen. Für jede Aufgabe gibt es Helferpunkte, als sichtbares Dankeschön. Deine Aufgaben stehen weiter unten. Dort kannst du sie auch wieder abgeben.
 
 ### Datei `v1-06` – Fahrgemeinschaften
 
-> Für Auswärtsspiele suchen wir Fahrer. Ganz oben in der Übersicht siehst du, wohin es geht und wie viele Plätze schon belegt sind. Wähle, ob du selbst fährst, gib deine freien Plätze an und tipp auf Übernehmen. So sehen alle, wer fährt.
+> Für Auswärtsspiele suchen wir Fahrer. Bei jedem Auswärtsspiel führt dich der Knopf Route planen direkt zur Halle. Tipp beim Fahrdienst auf das Plus, gib deine freien Plätze an und tipp auf Übernehmen. So sehen alle, wer fährt.
 
 ### Datei `v1-07` – Kalender aufs Handy
 
-> Im Kalender siehst du alle Termine auf einen Blick: Spiele, Schiedsgericht und Aufgaben. Mit In meinen Kalender übernehmen lädst du die Termine herunter und fügst sie in den Kalender deines Handys ein. Wenn du willst, auch nur deine eigenen Aufgaben.
+> Im Kalender siehst du alle Termine auf einen Blick: Spiele, Schiedsgericht und Aufgaben, als Liste oder als Monat. Über Export lädst du die Termine herunter und fügst sie in den Kalender deines Handys ein. Wenn du willst, auch nur deine eigenen Aufgaben.
 
 ### Datei `v1-08` – Für Eltern: Kinder anlegen
 
@@ -44,7 +44,7 @@ So geht's:
 
 ### Datei `v1-09` – Los geht's
 
-> Passwort vergessen? Kein Problem: Dein Trainer oder die Orga gibt dir ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
+> Passwort vergessen? Kein Problem: Sprich deinen Trainer oder die Orga an, dann bekommst du ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
 
 ## Video 2: TuB Helfer-Orga – Für Trainer & Orga
 
@@ -52,37 +52,37 @@ So geht's:
 
 > Dieses Video ist für Trainerinnen und Trainer, für die Orga und für den Admin. Du siehst, wie du Aufgaben anlegst, Helferpunkte auswertest und den Spielplan verwaltest.
 
-### Datei `v2-02` – Was du zusätzlich kannst
+### Datei `v2-02` – Die Verwaltung
 
-> Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen, plus ein paar Extras: Du legst Aufgaben an und siehst die Punkte & Auswertung. Trainer sehen ihr Team, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.
+> Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen. Dazu kommt unter Mehr die Verwaltung: Dort legst du Spiele und Aufgaben an und siehst die Helferpunkte. Trainer verwalten ihre eigenen Teams, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.
 
 ### Datei `v2-03` – Aufgaben für einen Spieltag
 
-> Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne unter Spieltage das Spiel. Oben siehst du, wer zugesagt hat. Weiter unten, bei Neuen Orga-Punkt erstellen, wählst du die Kategorie oder schreibst eine eigene, dazu Details, wie viele Personen du brauchst und wie viele Punkte es gibt. Hinzufügen, und schon sehen alle Eltern des Teams die Aufgabe. Mit Löschen entfernst du sie wieder.
+> Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne unter Spieltage das Spiel und klick bei Aufgaben auf Plus Aufgabe. Wähle, was gebraucht wird, oder schreib eine eigene Bezeichnung, dazu Details, wie viele Helfer du brauchst und wie viele Punkte es gibt. Aufgabe anlegen, und schon sehen alle Eltern des Teams die Aufgabe. Über Aufgabe ändern kannst du sie jederzeit anpassen.
 
 ### Datei `v2-04` – Aufgaben ohne Spieltag
 
-> Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du unter Freie Aufgaben an. Gleiches Prinzip: Kategorie, Details, Helfer, Punkte, Teams und Datum.
+> Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du in der Verwaltung unter Aufgaben an. Gleiches Prinzip: Bezeichnung, Details, Helfer, Punkte, dazu Datum und Teams.
 
-### Datei `v2-05` – Punkte & Auswertung
+### Datei `v2-05` – Helferpunkte
 
-> Unter Punkte & Auswertung siehst du, wie viele Helferpunkte die Eltern gesammelt haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.
+> Unter Helferpunkte siehst du, wie viele Punkte die Eltern gesammelt haben, auch für Aufgaben, die sie für ihre Kinder übernommen haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.
 
-### Datei `v2-06` – Für den Admin
+### Datei `v2-06` – Für Orga & Admin
 
-> Ab hier geht es um die Aufgaben des Admins. Als Trainer kannst du an dieser Stelle aufhören.
+> Ab hier geht es um die Aufgaben von Orga und Admin. Als Trainer kannst du an dieser Stelle aufhören.
 
 ### Datei `v2-07` – Spielplan aus SAMS importieren
 
-> Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn unter Admin hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Kommt ein neuer Spielplan, setzt du das Team vorher oben unter Spielplan zurücksetzen zurück.
+> Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn in der Verwaltung unter SAMS-Import hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Spiele, die schon da sind, werden übersprungen.
 
 ### Datei `v2-08` – Rollen vergeben
 
-> Unter Rollen vergeben machst du aus einem normalen Konto einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt ab dem nächsten Login.
+> Rollen vergibt nur der Admin. Unter Personen öffnest du das Konto und machst daraus einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt sofort.
 
-### Datei `v2-09` – Passwort zurücksetzen & Konten löschen
+### Datei `v2-09` – Passwort zurücksetzen & Personen löschen
 
-> Hat jemand sein Passwort vergessen, vergibst du unter Passwort zurücksetzen ein neues, mit mindestens acht Zeichen, und gibst es der Person weiter. Ganz unten kannst du Konten löschen, zum Beispiel wenn jemand den Verein verlässt.
+> Hat jemand sein Passwort vergessen, setzt du auf derselben Seite ein neues. Lässt du das Feld leer, erzeugt die App ein zufälliges Passwort. Es wird nur einmal angezeigt, also gleich notieren und persönlich weitergeben. Ganz unten kannst du Personen löschen, zum Beispiel wenn jemand den Verein verlässt.
 
 ### Datei `v2-10` – Danke!
 

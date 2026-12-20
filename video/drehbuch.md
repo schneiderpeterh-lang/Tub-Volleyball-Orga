@@ -14,7 +14,7 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 ### v1-02 · Schritt 1 – Registrieren
 
-**Bild:** App (nicht eingeloggt), Seite „Start“
+**Bild:** App (nicht eingeloggt), Seite „login“
 
 **Einblendung:** Name, E-Mail, Passwort · Spieler/in oder Elternteil · Team wählen · Vereinscode vom Trainer
 
@@ -22,7 +22,7 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 ### v1-03 · Schritt 2 – Einloggen & Übersicht
 
-**Bild:** App (nicht eingeloggt), Seite „Start“
+**Bild:** App (nicht eingeloggt), Seite „login“
 
 **Einblendung:** „Angemeldet bleiben“ spart Tipparbeit · Deine Helferpunkte · Offene Aufgaben · Nächster Spieltag
 
@@ -30,7 +30,7 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 ### v1-04 · Schritt 3 – Spieltage: zu- und absagen
 
-**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „Start“
+**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „uebersicht“
 
 **Einblendung:** Alle Termine deines Teams · Spiel antippen für Details · Zusagen oder absagen · Eltern auch für ihr Kind
 
@@ -38,31 +38,31 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 ### v1-05 · Schritt 4 – Helferaufgaben übernehmen
 
-**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „Start“
+**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „uebersicht“
 
-**Einblendung:** Cafeteria, Aufbau, Schiedsgericht … · Aufgabe wählen, eintragen · Helferpunkte als Dankeschön · Wieder abgeben möglich
+**Einblendung:** Kuchen, Aufbau, Schiedsgericht … · Plus antippen, übernehmen · Helferpunkte als Dankeschön · Wieder abgeben möglich
 
-**Sprechtext:** Bei jedem Heimspiel brauchen wir Helfer: für die Cafeteria, den Aufbau oder das Schiedsgericht. Unter Hilfe gesucht siehst du, was noch offen ist. Trag ein, was du mitbringst, und tipp auf Eintragen. Für jede Aufgabe gibt es Helferpunkte, als sichtbares Dankeschön. Deine Aufgaben stehen weiter unten. Dort kannst du sie auch wieder abgeben.
+**Sprechtext:** Bei jedem Heimspiel brauchen wir Helfer: für die Cafeteria, den Aufbau oder das Schiedsgericht. Unter Hilfe gesucht siehst du, was noch offen ist. Tipp auf das Plus, trag ein, was du mitbringst, und tipp auf Übernehmen. Für jede Aufgabe gibt es Helferpunkte, als sichtbares Dankeschön. Deine Aufgaben stehen weiter unten. Dort kannst du sie auch wieder abgeben.
 
 ### v1-06 · Schritt 5 – Fahrgemeinschaften
 
-**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „Start“
+**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „spieltage“
 
-**Einblendung:** Fahrer für Auswärtsspiele · Ziel und Termin auf einen Blick · Freie Plätze angeben · Alle sehen, wer fährt
+**Einblendung:** Fahrer für Auswärtsspiele · „Route planen“ führt zur Halle · Freie Plätze angeben · Alle sehen, wer fährt
 
-**Sprechtext:** Für Auswärtsspiele suchen wir Fahrer. Ganz oben in der Übersicht siehst du, wohin es geht und wie viele Plätze schon belegt sind. Wähle, ob du selbst fährst, gib deine freien Plätze an und tipp auf Übernehmen. So sehen alle, wer fährt.
+**Sprechtext:** Für Auswärtsspiele suchen wir Fahrer. Bei jedem Auswärtsspiel führt dich der Knopf Route planen direkt zur Halle. Tipp beim Fahrdienst auf das Plus, gib deine freien Plätze an und tipp auf Übernehmen. So sehen alle, wer fährt.
 
 ### v1-07 · Schritt 6 – Kalender aufs Handy
 
-**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „kalender“
+**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „uebersicht“
 
-**Einblendung:** Spiele, Schiedsgericht, Aufgaben · Liste oder Monat · „In meinen Kalender übernehmen“ · Auch nur eigene Aufgaben
+**Einblendung:** Spiele, Schiedsgericht, Aufgaben · Liste oder Monat · „Export“ in den Handy-Kalender · Auch nur eigene Aufgaben
 
-**Sprechtext:** Im Kalender siehst du alle Termine auf einen Blick: Spiele, Schiedsgericht und Aufgaben. Mit In meinen Kalender übernehmen lädst du die Termine herunter und fügst sie in den Kalender deines Handys ein. Wenn du willst, auch nur deine eigenen Aufgaben.
+**Sprechtext:** Im Kalender siehst du alle Termine auf einen Blick: Spiele, Schiedsgericht und Aufgaben, als Liste oder als Monat. Über Export lädst du die Termine herunter und fügst sie in den Kalender deines Handys ein. Wenn du willst, auch nur deine eigenen Aufgaben.
 
 ### v1-08 · Schritt 7 – Für Eltern: Kinder anlegen
 
-**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „familie“
+**Bild:** App (Julia Becker (Elternteil, Testkonto)), Seite „uebersicht“
 
 **Einblendung:** Kind anlegen, Team wählen · Einwilligung bestätigen · Für dein Kind zusagen und helfen
 
@@ -72,11 +72,11 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 **Bild:** Titelkarte (outro)
 
-**Sprechtext:** Passwort vergessen? Kein Problem: Dein Trainer oder die Orga gibt dir ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
+**Sprechtext:** Passwort vergessen? Kein Problem: Sprich deinen Trainer oder die Orga an, dann bekommst du ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
 
 ## Video 2: TuB Helfer-Orga – Für Trainer & Orga
 
-*Aufgaben anlegen, Punkte auswerten, Spielplan verwalten* – Ansicht: PC
+*Spiele und Aufgaben verwalten, Helferpunkte, Spielplan* – Ansicht: PC
 
 ### v2-01 · Willkommen
 
@@ -84,67 +84,67 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 **Sprechtext:** Dieses Video ist für Trainerinnen und Trainer, für die Orga und für den Admin. Du siehst, wie du Aufgaben anlegst, Helferpunkte auswertest und den Spielplan verwaltest.
 
-### v2-02 · Schritt 1 – Was du zusätzlich kannst
+### v2-02 · Schritt 1 – Die Verwaltung
 
-**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „Start“
+**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „uebersicht“
 
-**Einblendung:** Alles, was Eltern sehen · Aufgaben anlegen und löschen · Punkte & Auswertung · Rollen vergibt nur der Admin
+**Einblendung:** Alles, was Eltern sehen · Mehr → Verwaltung · Trainer: eigene Teams · Rollen vergibt der Admin
 
-**Sprechtext:** Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen, plus ein paar Extras: Du legst Aufgaben an und siehst die Punkte & Auswertung. Trainer sehen ihr Team, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.
+**Sprechtext:** Als Trainer, Organisator oder Admin siehst du alles, was Eltern und Spieler auch sehen. Dazu kommt unter Mehr die Verwaltung: Dort legst du Spiele und Aufgaben an und siehst die Helferpunkte. Trainer verwalten ihre eigenen Teams, die Orga und der Admin alle Teams. Diese Rollen kann man sich nicht selbst geben. Sie vergibt der Admin.
 
 ### v2-03 · Schritt 2 – Aufgaben für einen Spieltag
 
 **Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „spieltage“
 
-**Einblendung:** Spiel öffnen · „Neuen Orga-Punkt erstellen“ · Kategorie, Details, Personen, Punkte · Zusagen des Teams im Blick
+**Einblendung:** Spieltage → Spiel · „+ Aufgabe“ · Was, Details, Helfer, Punkte · Für alle Eltern des Teams sichtbar
 
-**Sprechtext:** Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne unter Spieltage das Spiel. Oben siehst du, wer zugesagt hat. Weiter unten, bei Neuen Orga-Punkt erstellen, wählst du die Kategorie oder schreibst eine eigene, dazu Details, wie viele Personen du brauchst und wie viele Punkte es gibt. Hinzufügen, und schon sehen alle Eltern des Teams die Aufgabe. Mit Löschen entfernst du sie wieder.
+**Sprechtext:** Aufgaben für einen Spieltag legst du direkt beim Spiel an. Öffne unter Spieltage das Spiel und klick bei Aufgaben auf Plus Aufgabe. Wähle, was gebraucht wird, oder schreib eine eigene Bezeichnung, dazu Details, wie viele Helfer du brauchst und wie viele Punkte es gibt. Aufgabe anlegen, und schon sehen alle Eltern des Teams die Aufgabe. Über Aufgabe ändern kannst du sie jederzeit anpassen.
 
 ### v2-04 · Schritt 3 – Aufgaben ohne Spieltag
 
-**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „aufgaben“
+**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „verwaltung“
 
-**Einblendung:** Unter „Freie Aufgaben“ · z. B. Trikots waschen, Geräteraum · Teams und Datum wählen
+**Einblendung:** Verwaltung → Aufgaben · z. B. Trikots waschen, Geräteraum · Datum und Teams wählen
 
-**Sprechtext:** Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du unter Freie Aufgaben an. Gleiches Prinzip: Kategorie, Details, Helfer, Punkte, Teams und Datum.
+**Sprechtext:** Aufgaben ohne Spieltag, zum Beispiel Trikots waschen oder den Geräteraum aufräumen, legst du in der Verwaltung unter Aufgaben an. Gleiches Prinzip: Bezeichnung, Details, Helfer, Punkte, dazu Datum und Teams.
 
-### v2-05 · Schritt 4 – Punkte & Auswertung
+### v2-05 · Schritt 4 – Helferpunkte
 
-**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „punkte“
+**Bild:** App (Jonas Weber (Trainer, Testkonto)), Seite „verwaltung“
 
-**Einblendung:** Helferpunkte aller Eltern · Trainer: gefiltert aufs eigene Team · Wer hilft viel, wen ansprechen?
+**Einblendung:** Punkte aller Eltern · inkl. Aufgaben für die Kinder · Trainer: aufs eigene Team gefiltert · Wer hilft viel, wen ansprechen?
 
-**Sprechtext:** Unter Punkte & Auswertung siehst du, wie viele Helferpunkte die Eltern gesammelt haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.
+**Sprechtext:** Unter Helferpunkte siehst du, wie viele Punkte die Eltern gesammelt haben, auch für Aufgaben, die sie für ihre Kinder übernommen haben. Als Trainer ist die Liste automatisch auf dein Team gefiltert. So erkennst du, wer viel hilft und wen man vielleicht mal ansprechen kann.
 
-### v2-06 · Für den Admin
+### v2-06 · Für Orga & Admin
 
 **Bild:** Titelkarte (kapitel)
 
-**Sprechtext:** Ab hier geht es um die Aufgaben des Admins. Als Trainer kannst du an dieser Stelle aufhören.
+**Sprechtext:** Ab hier geht es um die Aufgaben von Orga und Admin. Als Trainer kannst du an dieser Stelle aufhören.
 
 ### v2-07 · Schritt 5 – Spielplan aus SAMS importieren
 
-**Bild:** App (Sabine Krüger (Admin, Testkonto)), Seite „admin“
+**Bild:** App (Petra Lange (Organisatorin, Testkonto)), Seite „verwaltung“
 
-**Einblendung:** Spielplan in SAMS als CSV exportieren · Hochladen, Vorschau prüfen · Team wählen, importieren · Schiedsgericht-Aufgaben automatisch
+**Einblendung:** Orga und Admin · SAMS-Spielplan als CSV · Vorschau prüfen, Team wählen · Schiedsgericht-Aufgaben automatisch
 
-**Sprechtext:** Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn unter Admin hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Kommt ein neuer Spielplan, setzt du das Team vorher oben unter Spielplan zurücksetzen zurück.
+**Sprechtext:** Den Spielplan musst du nicht abtippen. Exportiere ihn in SAMS als CSV-Datei und lade ihn in der Verwaltung unter SAMS-Import hoch. Die App übernimmt nur Spiele, bei denen TuB Bocholt spielt oder das Schiedsgericht stellt, und legt für jeden Schiedsgericht-Einsatz automatisch eine Aufgabe an. Team wählen, importieren, fertig. Spiele, die schon da sind, werden übersprungen.
 
 ### v2-08 · Schritt 6 – Rollen vergeben
 
-**Bild:** App (Sabine Krüger (Admin, Testkonto)), Seite „admin“
+**Bild:** App (Sabine Krüger (Admin, Testkonto)), Seite „verwaltung“
 
-**Einblendung:** Trainer, Organisator, Admin · Nur der Admin vergibt Rollen · Gilt ab dem nächsten Login
+**Einblendung:** Nur der Admin · Verwaltung → Personen · Trainer, Organisator, Admin · Gilt sofort
 
-**Sprechtext:** Unter Rollen vergeben machst du aus einem normalen Konto einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt ab dem nächsten Login.
+**Sprechtext:** Rollen vergibt nur der Admin. Unter Personen öffnest du das Konto und machst daraus einen Trainer, eine Organisatorin oder einen weiteren Admin. Die neue Rolle gilt sofort.
 
-### v2-09 · Schritt 7 – Passwort zurücksetzen & Konten löschen
+### v2-09 · Schritt 7 – Passwort zurücksetzen & Personen löschen
 
-**Bild:** App (Sabine Krüger (Admin, Testkonto)), Seite „admin“
+**Bild:** App (Sabine Krüger (Admin, Testkonto)), Seite „v_personen“
 
-**Einblendung:** Neues Passwort, mind. 8 Zeichen · Persönlich weitergeben · Konten löschen, wenn jemand geht
+**Einblendung:** Leer lassen = zufälliges Passwort · Wird nur einmal angezeigt · Persönlich weitergeben · Personen löschen, wenn jemand geht
 
-**Sprechtext:** Hat jemand sein Passwort vergessen, vergibst du unter Passwort zurücksetzen ein neues, mit mindestens acht Zeichen, und gibst es der Person weiter. Ganz unten kannst du Konten löschen, zum Beispiel wenn jemand den Verein verlässt.
+**Sprechtext:** Hat jemand sein Passwort vergessen, setzt du auf derselben Seite ein neues. Lässt du das Feld leer, erzeugt die App ein zufälliges Passwort. Es wird nur einmal angezeigt, also gleich notieren und persönlich weitergeben. Ganz unten kannst du Personen löschen, zum Beispiel wenn jemand den Verein verlässt.
 
 ### v2-10 · Danke!
 

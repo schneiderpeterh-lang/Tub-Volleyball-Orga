@@ -19,7 +19,7 @@ Zwei Videos, gebaut aus einer **Demo-App mit erfundenen Testdaten** – nie mit 
 ## Voraussetzungen
 
 Die Videos zeigen die **PHP-App** (Version 5.x, All-Inkl). Ihr Code liegt nicht in diesem Repo:
-- PHP-App entpackt in `/var/tmp/tubphp/app` (oder `DEMO_APP_DIR` setzen), ohne echte `config.php`
+- PHP-App entpackt in `/var/tmp/tubphp/app` (getestet mit App-Version 5.9) (oder `DEMO_APP_DIR` setzen), ohne echte `config.php`
 - MariaDB mit leerer Datenbank `tubdemo` auf `127.0.0.1:3307`, Benutzer `tub` / `demo`, Schema aus `sql/schema.mysql.sql`
 - PHP 8.2+ mit `pdo_mysql`, Node mit Playwright, ffmpeg (mit libass), espeak-ng mit `mbrola-de6` (Computerstimme), Python mit `qrcode[pil]`
 
