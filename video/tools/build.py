@@ -261,12 +261,18 @@ def render_graphics(data, cfg, build):
 LEAD, TAIL, CARD_TAIL = 0.4, 0.7, 1.2
 
 
+REC = {}  # Aufnahmen je Szene (aus recordings.json), damit keine Aktion abgeschnitten wird
+
+
 def scene_length(s, durations):
-    return round(durations[s["id"]] + LEAD + (CARD_TAIL if s.get("karte") else TAIL), 2)
+    sprache = durations[s["id"]] + LEAD + (CARD_TAIL if s.get("karte") else TAIL)
+    r = REC.get(s["id"])
+    bild = r["length"] - 0.2 + 0.4 if r and not s.get("karte") else 0
+    return round(max(sprache, bild), 2)
 
 
 def compose_scenes(data, build, durations):
-    rec = json.loads((build / "recordings.json").read_text()) if (build / "recordings.json").exists() else {}
+    rec = REC
     seg = build / "seg"
     seg.mkdir(exist_ok=True)
     L = layout(data)
@@ -442,6 +448,8 @@ def main():
     durations, sources = make_audio(data, build)
     if not a.no_record:
         record(data, build, a.only)
+    if (build / "recordings.json").exists():
+        REC.update(json.loads((build / "recordings.json").read_text()))
     render_graphics(data, cfg, build)
     joined = compose_scenes(data, build, durations)
     mix = make_soundtrack(data, build, durations)
