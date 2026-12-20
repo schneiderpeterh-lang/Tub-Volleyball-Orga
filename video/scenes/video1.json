@@ -1,0 +1,160 @@
+{
+  "id": "v1",
+  "titel": "TuB Helfer-Orga – So funktioniert's",
+  "untertitel": "Für Eltern, Spielerinnen und Spieler",
+  "geraet": "handy",
+  "szenen": [
+    {
+      "id": "v1-01",
+      "kapitel": "",
+      "titel": "Willkommen",
+      "karte": "intro",
+      "text": "Hallo! Bei TuB Bocholt Volleyball organisieren wir Spieltage, Helferaufgaben und Fahrten an einem Ort: in der Helfer-Orga. In drei Minuten zeigen wir dir, wie sie funktioniert."
+    },
+    {
+      "id": "v1-02",
+      "kapitel": "1",
+      "titel": "Registrieren",
+      "stichpunkte": ["Name, E-Mail, Passwort", "Spieler/in oder Elternteil", "Team wählen", "Vereinscode vom Trainer"],
+      "als": null,
+      "text": "Zuerst registrierst du dich einmalig. Gib deinen Namen, deine E-Mail-Adresse und ein Passwort mit mindestens acht Zeichen ein. Wähle, ob du Spielerin, Spieler oder Elternteil bist, und dein Team. Den Vereinscode bekommst du von deinem Trainer oder der Orga. Datenschutz bestätigen, registrieren, fertig.",
+      "aktionen": [
+        {"do": "wait", "ms": 600},
+        {"do": "tab", "name": "Neu Registrieren"},
+        {"do": "fill", "label": "Name", "value": "Julia Becker"},
+        {"do": "fill", "label": "E-Mail", "value": "julia.neu@demo.tub", "nth": 0},
+        {"do": "fill", "label": "Passwort (mind. 8 Zeichen)", "value": "Sommer-2027"},
+        {"do": "select", "label": "Ich bin", "option": "Elternteil"},
+        {"do": "multiselect", "label": "Team", "option": "U14"},
+        {"do": "fill", "label": "Vereinscode (bekommst du vom Trainer oder der Orga)", "value": "demo-code-2027"},
+        {"do": "show", "text": "Ich habe die Datenschutzhinweise gelesen"},
+        {"do": "check", "text": "Ich habe die Datenschutzhinweise gelesen"},
+        {"do": "button", "name": "Registrieren"},
+        {"do": "show", "text": "Erfolgreich registriert!"},
+        {"do": "wait", "ms": 1200}
+      ]
+    },
+    {
+      "id": "v1-03",
+      "kapitel": "2",
+      "titel": "Einloggen & Übersicht",
+      "stichpunkte": ["„Angemeldet bleiben“ spart Tipparbeit", "Deine Helferpunkte", "Offene Aufgaben", "Nächster Spieltag"],
+      "als": null,
+      "text": "Danach loggst du dich mit E-Mail und Passwort ein. Auf der Übersicht siehst du sofort deine Helferpunkte, wie viele Aufgaben in deinen Teams noch offen sind und wann der nächste Spieltag ist.",
+      "aktionen": [
+        {"do": "fill", "label": "E-Mail", "value": "julia@demo.tub", "nth": 0},
+        {"do": "fill", "label": "Passwort", "value": "Demo-Passwort-2027", "nth": 0},
+        {"do": "button", "name": "Einloggen"},
+        {"do": "wait", "ms": 2500},
+        {"do": "show", "text": "Offene Aufgaben"},
+        {"do": "wait", "ms": 1500},
+        {"do": "show", "text": "Nächster Spieltag"},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v1-04",
+      "kapitel": "3",
+      "titel": "Spieltage: zu- und absagen",
+      "stichpunkte": ["Alle Termine deines Teams", "Spiel antippen für Details", "Zusagen oder absagen", "Eltern auch für ihr Kind"],
+      "als": "julia",
+      "start": "",
+      "text": "Unter Spieltage findest du alle Termine deines Teams. Tipp auf ein Spiel, um die Details zu sehen. Hier sagst du zu oder ab, als Elternteil auch für dein Kind. So weiß der Trainer früh, wer dabei ist.",
+      "aktionen": [
+        {"do": "nav", "page": "Spieltage"},
+        {"do": "wait", "ms": 800},
+        {"do": "expander", "text": "TuB Bocholt U14 vs. SV Rhede"},
+        {"do": "show", "text": "Spieler-Teilnahme"},
+        {"do": "select", "label": "Wer?", "option": "Kind: Mia Becker", "nth": 0},
+        {"do": "button", "name": "✅ Bin dabei", "nth": 0},
+        {"do": "wait", "ms": 1200},
+        {"do": "show", "text": "Dabei ("},
+        {"do": "wait", "ms": 1200}
+      ]
+    },
+    {
+      "id": "v1-05",
+      "kapitel": "4",
+      "titel": "Helferaufgaben übernehmen",
+      "stichpunkte": ["Cafeteria, Aufbau, Schiedsgericht …", "Aufgabe wählen, eintragen", "Helferpunkte als Dankeschön", "Wieder abgeben möglich"],
+      "als": "julia",
+      "start": "",
+      "text": "Bei jedem Heimspiel brauchen wir Helfer: für die Cafeteria, den Aufbau oder das Schiedsgericht. Unter Hilfe gesucht siehst du, was noch offen ist. Trag ein, was du mitbringst, und tipp auf Eintragen. Für jede Aufgabe gibt es Helferpunkte, als sichtbares Dankeschön. Deine Aufgaben stehen weiter unten. Dort kannst du sie auch wieder abgeben.",
+      "aktionen": [
+        {"do": "show", "text": "Hilfe gesucht"},
+        {"do": "wait", "ms": 1200},
+        {"do": "show", "text": "Was bringst du mit?", "align": 0.45},
+        {"do": "fill", "label": "Was bringst du mit?", "value": "Muffins", "nth": 0},
+        {"do": "button", "name": "🍰 Eintragen", "nth": 0},
+        {"do": "wait", "ms": 2000},
+        {"do": "show", "text": "Deine Aufgaben"},
+        {"do": "wait", "ms": 1500},
+        {"do": "show", "text": "Muffins"},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v1-06",
+      "kapitel": "5",
+      "titel": "Fahrgemeinschaften",
+      "stichpunkte": ["Fahrer für Auswärtsspiele", "Ziel und Termin auf einen Blick", "Freie Plätze angeben", "Alle sehen, wer fährt"],
+      "als": "julia",
+      "start": "",
+      "text": "Für Auswärtsspiele suchen wir Fahrer. Ganz oben in der Übersicht siehst du, wohin es geht und wie viele Plätze schon belegt sind. Wähle, ob du selbst fährst, gib deine freien Plätze an und tipp auf Übernehmen. So sehen alle, wer fährt.",
+      "aktionen": [
+        {"do": "show", "text": "Fahrer für Auswärtsspiele gesucht"},
+        {"do": "wait", "ms": 1500},
+        {"do": "show", "text": "Freie Plätze (ohne Fahrer)", "align": 0.4},
+        {"do": "number", "label": "Freie Plätze (ohne Fahrer)", "value": "4", "nth": 0},
+        {"do": "button", "name": "🚀 Übernehmen", "nth": 0},
+        {"do": "wait", "ms": 2000},
+        {"do": "show", "text": "Fahrdienst"},
+        {"do": "wait", "ms": 1500}
+      ]
+    },
+    {
+      "id": "v1-07",
+      "kapitel": "6",
+      "titel": "Kalender aufs Handy",
+      "stichpunkte": ["Spiele, Schiedsgericht, Aufgaben", "Liste oder Monat", "„In meinen Kalender übernehmen“", "Auch nur eigene Aufgaben"],
+      "als": "julia",
+      "start": "kalender",
+      "text": "Im Kalender siehst du alle Termine auf einen Blick: Spiele, Schiedsgericht und Aufgaben. Mit In meinen Kalender übernehmen lädst du die Termine herunter und fügst sie in den Kalender deines Handys ein. Wenn du willst, auch nur deine eigenen Aufgaben.",
+      "aktionen": [
+        {"do": "wait", "ms": 1500},
+        {"do": "show", "text": "Januar 2027", "align": 0.15},
+        {"do": "wait", "ms": 2000},
+        {"do": "show", "text": "In meinen Kalender übernehmen", "align": 0.15},
+        {"do": "button", "name": "In meinen Kalender übernehmen"},
+        {"do": "wait", "ms": 4000}
+      ]
+    },
+    {
+      "id": "v1-08",
+      "kapitel": "7",
+      "titel": "Für Eltern: Kinder anlegen",
+      "stichpunkte": ["Kind anlegen, Team wählen", "Einwilligung bestätigen", "Für dein Kind zusagen und helfen"],
+      "als": "julia",
+      "start": "familie",
+      "text": "Für Eltern: Unter Familie legst du deine Kinder an und ordnest sie ihrem Team zu. Dann siehst du alle Termine deiner Kinder und kannst für sie zusagen. Ist dein Kind schon von jemand anderem angelegt, verknüpft euch die Orga.",
+      "aktionen": [
+        {"do": "wait", "ms": 1000},
+        {"do": "show", "text": "Kind anlegen", "align": 0.1},
+        {"do": "fill", "label": "Name Kind", "value": "Noah Becker"},
+        {"do": "multiselect", "label": "Teams", "option": "U12"},
+        {"do": "check", "text": "Ich bin für dieses Kind sorgeberechtigt"},
+        {"do": "button", "name": "Kind anlegen"},
+        {"do": "wait", "ms": 1500},
+        {"do": "show", "text": "Meine Kinder", "align": 0.05},
+        {"do": "wait", "ms": 2000}
+      ]
+    },
+    {
+      "id": "v1-09",
+      "kapitel": "",
+      "titel": "Los geht's",
+      "karte": "outro",
+      "text": "Passwort vergessen? Kein Problem: Dein Trainer oder die Orga gibt dir ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!"
+    }
+  ]
+}
