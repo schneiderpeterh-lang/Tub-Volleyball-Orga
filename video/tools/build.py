@@ -159,18 +159,18 @@ def card_html(data, cfg, s):
         url = (cfg.get("app_url") or "").strip()
         if url:
             qr = build_qr(url)
-            ziel = (f'<img src="file://{qr}" style="width:300px;height:300px;border-radius:24px;background:#fff;padding:18px">'
-                    f'<div style="font-size:46px;font-weight:700">{html.escape(url.replace("https://", ""))}</div>')
+            ziel = (f'<img src="file://{qr}" style="width:260px;height:260px;border-radius:24px;background:#fff;padding:16px">'
+                    f'<div style="font-size:46px;font-weight:700">{html.escape(url.replace("https://", ""))}</div>'
+                    f'<div style="font-size:32px;color:{FLIEDER}">Den Vereinscode bekommst du von deinem Trainer oder der Orga.</div>')
         else:
             ziel = (f'<div style="font-size:40px;max-width:1300px;line-height:1.35">Den Link zur App und den Vereinscode<br>'
                     f'bekommst du von deinem Trainer oder der Orga.</div>')
         zeile = "Jetzt registrieren und mithelfen!" if data["geraet"] == "handy" else "Danke für euren Einsatz!"
         body = f"""
-        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center">
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;padding-bottom:110px">
           {logo_html(cfg, 150)}
           <div style="font-size:76px;font-weight:800">{zeile}</div>
           {ziel}
-          <div class="eyebrow" style="margin-top:20px">TuB Helfer-Orga · Spieltage, Helferaufgaben und Fahrten an einem Ort</div>
         </div>"""
     else:  # Kapitelkarte
         body = f"""

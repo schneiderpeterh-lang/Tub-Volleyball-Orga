@@ -72,7 +72,7 @@ Erzeugt aus `video/scenes/*.json` mit `python3 video/tools/build.py docs`. Ände
 
 **Bild:** Titelkarte (outro)
 
-**Sprechtext:** Passwort vergessen? Kein Problem: Sprich deinen Trainer oder die Orga an, dann bekommst du ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
+**Sprechtext:** Passwort vergessen? Kein Problem: Sag deinem Trainer Bescheid, dann bekommst du vom Admin ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
 
 ## Video 2: TuB Helfer-Orga – Für Trainer & Orga
 

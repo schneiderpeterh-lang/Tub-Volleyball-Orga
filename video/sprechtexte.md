@@ -44,7 +44,7 @@ So geht's:
 
 ### Datei `v1-09` – Los geht's
 
-> Passwort vergessen? Kein Problem: Sprich deinen Trainer oder die Orga an, dann bekommst du ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
+> Passwort vergessen? Kein Problem: Sag deinem Trainer Bescheid, dann bekommst du vom Admin ein neues. Jetzt registrieren und mithelfen. Danke, dass du dabei bist!
 
 ## Video 2: TuB Helfer-Orga – Für Trainer & Orga
 
